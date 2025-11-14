@@ -1,0 +1,44 @@
+.class2 {
+  border: solid 1px black;
+}
+
+.parent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.box1 {
+  background-color: black;
+  width: 50px;
+  height: 50px;
+  margin-right: 30px;
+}
+
+.box2 {
+  background-color: red;
+  width: 50px;
+  height: 50px;
+  margin-top: 5pxpx;
+}
+
+#container {
+  background-color: green;
+  padding: 20px;
+}
+
+h3 {
+  font-size: 50px;
+  color: white;
+  margin: 0;
+}
+
+@media screen and (min-width: 600px) and (max-width: 900px) {
+  #container {
+    background-color: blueviolet;
+  }
+
+  h3 {
+    font-size: 75px;
+    color: yellow;
+  }
+}
